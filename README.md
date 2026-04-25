@@ -3,15 +3,15 @@ IoT-based health monitoring system integrated with Ethereum smart contracts for 
 Overall Architecture of our system
 
 Pulse Sensor + PIR
-        ↓
+        ->
 Raspberry Pi (Python)
-        ↓
+        ->
 JSON Data
-        ↓
+        ->
 Node.js Backend
-        ↓
+        ->
 Smart Contract (Solidity)
-        ↓
+        ->
 Ethereum Sepolia Network
-        ↓
+        ->
 Etherscan Verification
