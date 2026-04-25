@@ -15,3 +15,14 @@ Smart Contract (Solidity)
 Ethereum Sepolia Network
         ->
 Etherscan Verification
+
+# Compile
+npx hardhat compile
+
+# Deploy
+npx hardhat run scripts/deploy.js --network sepolia
+
+# Run backend
+node backend/pushData.js
+## 🔗 Deployed Contract
+https://sepolia.etherscan.io/address/0x1e5F73178604e827355B3F9667c8F9C8Ebcd70f2
